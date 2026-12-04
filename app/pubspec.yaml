@@ -1,0 +1,24 @@
+name: tsag_agaar
+description: "Цаг агаарын аппликейшн — Flutter + Hive (NoSQL)"
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2          # Open-Meteo руу хүсэлт илгээх
+  provider: ^6.1.2      # аппын төлөв (state)
+  hive: ^2.2.3          # NoSQL өгөгдлийн сан
+  hive_flutter: ^1.1.0  # Hive-г Flutter-тэй холбох
+  geolocator: ^13.0.1   # GPS байршил
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
